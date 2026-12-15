@@ -10,8 +10,8 @@ jmp:
 
    
 publica:
- - title: Publication
-    description: <strong>You, Shijun,</strong> and Shin-Yi Chou. "Air pollution and health of working-age population&#58; Evidence from thermal inversion." <i>Economics &amp; Human Biology</i> 59 (2025)&#58; 101558. [<a href="https://doi.org/10.1016/j.ehb.2025.101558" target="_blank">Journal link</a>]
+  - title: Publication
+    description: <strong>You, Shijun,</strong> and Shin-Yi Chou. "Air pollution and health of working-age population&#58; Evidence from thermal inversion." <i>Economics &amp; Human Biology</i> 59 (2025)&#58; 101558. [<a href="https://doi.org/10.1016/j.ehb.2025.101558" target="_blank">pdf</a>]
     numbering: 4
     abstract: Despite the significant impact of air pollution on public health, its causal effects on a national scale have not been extensively studied. In this paper, we examine the impact of PM2.5 on adult health in the United States using data from the Behavioral Risk Factor Surveillance System for 2001-2012, focusing on a period of relatively low pollution levels. To address the endogeneity issue, we use the two-stage least-squares regression with thermal inversion as an instrumental variable. Our findings provide evidence of the ongoing negative impact of air pollution on overall health. Specifically, we observe that a 1 unit rise in PM2.5 is associated with a significant increase in the number of mentally unwell days by 0.11 and an increase in asthma incidence by 0.16 percentage points. Additionally, our cost-benefit analysis demonstrates that the marginal benefit of improving PM2.5 standards far exceeds the associated marginal cost. 
   - title: Publication
