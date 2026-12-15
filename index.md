@@ -8,7 +8,7 @@ profile_picture:
 <strong>Welcome!</strong>
 
 <p>
-  I am a Ph.D. candidate in Economics at Lehigh University. 
+  I am an Assistant Professor at the University of International Business and Economics (UIBE). 
 </p>
 
 <strong>Research Interests</strong>
@@ -24,14 +24,14 @@ profile_picture:
 <p>
   Advisor: <a href="https://business.lehigh.edu/directory/shin-yi-chou" target="_blank">Shin-Yi Chou</a>.
 </p>
-
+<!--
 <strong>Contact Information:</strong>
 
  <p>
  <div>Department of Economics, Lehigh University</div>
  <div>621 Taylor St., Bethlehem, PA 18015, USA</div>
 </p>
-
+-->
 <p>
-  Email: <a href="mailto:shy420@lehigh.edu" target="_blank">shy420@lehigh.edu</a>
+  Email: <a href="mailto:shijunyou420@gmail.com" target="_blank">shijunyou420@gmail.com</a>
 </p>
