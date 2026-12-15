@@ -8,7 +8,7 @@ profile_picture:
 <strong>Welcome!</strong>
 
 <p>
-  I am an Assistant Professor at the University of International Business and Economics (UIBE). 
+  I am an assistant professor at the University of International Business and Economics (UIBE). 
 </p>
 
 <strong>Research Interests</strong>
